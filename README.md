@@ -27,6 +27,14 @@ Je conçois et développe des applications mobiles iOS/Android, des back-offices
 
 Les dépôts de ces projets restent privés (code client). Démos et détails sur demande.
 
+## MyApps : suite de 9 applications mobiles (projet perso, 2026)
+
+Une base commune React Native déclinée en 9 applications Android/iOS, avec Firebase, AdMob, scripts de build et de signature automatisés, et des bundles AAB générés pour Google Play :
+
+**AquaMe** · **AutoCarnet** · **BudgetMoi** · **FitLog** · **LinguaDay** · **MindSpace** · **NutriScan** · **SecureNote** · **TaskFlow**
+
+*Stack : React Native, TypeScript, Firebase, AdMob, scripts shell de build et de release.*
+
 ## Projets publics
 
 Les dépôts épinglés ci-dessous sont des projets personnels et de formation : Laravel, React Native, API, CI/CD.
